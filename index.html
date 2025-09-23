@@ -27,10 +27,12 @@
         <li><a href="#">Blog</a></li>
       </ul>
 
-      <form class="search">
-        <input type="search" name="query" placeholder="Search query">
-        <input type="submit" value="Go!">
-      </form>
+      <search>
+        <form class="search">
+          <input type="search" name="query" placeholder="Search query" aria-label="Search through site content">
+          <input type="submit" value="Go!">
+        </form>
+      </search>
     </nav>
 
     <main>
@@ -116,8 +118,8 @@
           <p>He has never seen a bear, but once read a Daily Mail article about them, and thinks they sound cool.</p>
         </section>
         
-        <section class="comments" tabindex="0">
-          <div class="show-hide">Show comments</div>
+        <section class="comments" >
+          <div class="show-hide" tabindex="0" role="button">Show comments</div>
 
           <div class="comment-wrapper">
 

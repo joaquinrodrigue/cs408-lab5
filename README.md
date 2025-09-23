@@ -1,8 +1,6 @@
 # lab-5-accessibility
 
-This is a starter project for web development with no frameworks and minimal
-dependencies. It is intended to be a starting point for web development projects
-that are written in plain HTML, CSS, and JavaScript.
+This is a project that recreates a fake website and implements accessibility features.
 
 ## Getting Started
 
@@ -43,3 +41,8 @@ Semantics 3: The `<div class="nav">` element can be changed to a `<nav>` element
 Images: I made the images more accessible, adding in title attributes and alt attributes.
 
 Audio: The links to download both the MP3 and OGG versions of the audio are now on the page
+
+Forms 1: The `aria-label` attribute will give the input a label for screen readers without needing to include a label element.
+Forms 2: I added `for` attributes for the labels that should associate them with their respective inputs.
+
+Show-Hide Button: I added a `tabindex` attribute to make it reachable via tab, and
